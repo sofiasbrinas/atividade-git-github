@@ -20,3 +20,15 @@ Em 1943, durante a Segunda Guerra Mundial, Dorothy foi contratada pelo NACA como
 - Dorothy nunca recebeu formalmente o título de supervisora, mesmo exercendo a função por anos — uma injustiça que reflete as barreiras institucionais que mulheres negras enfrentavam na época.
 - Ela é considerada um símbolo de resiliência, inteligência e liderança, e sua história hoje inspira milhares de jovens mulheres a seguirem carreiras em STEM.
 - Em 2019, foi homenageada postumamente pelo Congresso dos Estados Unidos com a **Medalha de Ouro do Congresso**, a mais alta honraria civil do país.
+
+## O que aprendi sobre Git e GitHub
+ 
+| Comando | Função |
+|---|---|
+| `git init` | Inicializa um novo repositório Git na pasta atual, criando o histórico de versionamento do projeto. |
+| `git add .` | Adiciona todos os arquivos modificados à área de preparação (staging area), deixando-os prontos para o commit. |
+| `git commit -m "mensagem"` | Registra as mudanças preparadas no histórico do repositório, com uma mensagem descrevendo o que foi alterado. |
+| `git push` | Envia os commits locais para o repositório remoto no GitHub, publicando as alterações. |
+| `git pull` | Baixa e integra as alterações do repositório remoto ao projeto local, mantendo o código atualizado. |
+| `git branch nome-da-branch` | Cria uma nova branch (ramificação), permitindo desenvolver funcionalidades de forma isolada sem afetar o código principal. |
+| `git merge nome-da-branch` | Une as alterações de uma branch à branch atual, integrando as mudanças desenvolvidas separadamente. |git
