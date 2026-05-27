@@ -17,7 +17,7 @@
 
 ## 👩🏾‍💻 Quem foi Dorothy Vaughan?
 
-![Dorothy Vaughan](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Dorothy_Vaughan.jpg/440px-Dorothy_Vaughan.jpg)
+![Dorothy Vaughan](https://ik.imagekit.io/mh1dhdhif/womakers%20code/dorothy.png)
 
 **Dorothy Vaughan** (1910–2008) foi uma matemática e cientista da computação norte-americana que trabalhou para o **NACA**, que mais tarde se tornaria a **NASA**. Nascida em Kansas City, Missouri, formou-se em matemática pelo Wilberforce College em 1929 e, antes de ingressar na agência espacial, trabalhou como professora por 14 anos na Virginia.
 
@@ -51,9 +51,9 @@ Em 1943, durante a Segunda Guerra Mundial, foi contratada pelo NACA como **"comp
 
 ## 🎬 Na Cultura Pop
 
-O livro **["Hidden Figures — Figuras Ocultas"](https://www.amazon.com.br/Hidden-Figures-American-Dream-Daughters/dp/0062742469)**, de Margot Lee Shetterly (2016), revelou ao mundo a história de Dorothy e suas colegas. A obra deu origem ao **filme homônimo indicado ao Oscar**, que você pode conferir no [site oficial](https://www.foxmovies.com/movies/hidden-figures).
+O livro **["Hidden Figures — Figuras Ocultas"](https://www.amazon.com.br/Hidden-Figures-American-Dream-Daughters/dp/0062742469)**, de Margot Lee Shetterly (2016), revelou ao mundo a história de Dorothy e suas colegas. A obra deu origem ao **filme homônimo indicado ao Oscar**, que você pode conferir no [site oficial](https://family.20thcenturystudios.com/movies/hidden-figures).
 
-[![Hidden Figures](https://upload.wikimedia.org/wikipedia/en/thumb/2/29/Hidden_Figures_film_poster.jpg/220px-Hidden_Figures_film_poster.jpg)](https://www.imdb.com/title/tt4846340/)
+[![Hidden Figures](https://ik.imagekit.io/mh1dhdhif/womakers%20code/91rmoJ7uHgL._AC_UF894,1000_QL80_DpWeblab_.jpg)
 
 ---
 
